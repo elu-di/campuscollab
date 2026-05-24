@@ -1,0 +1,10 @@
+# Database / Environment configs
+config.php
+.env
+
+# XAMPP / PHP clutter
+.phpunit.result.cache
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

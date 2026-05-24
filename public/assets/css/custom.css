@@ -1,0 +1,209 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+/* CSS Variables for Premium Theme */
+:root {
+    --bg-main: #0B0C10; /* Deep dark background */
+    --bg-secondary: #1F2833;
+    --accent-primary: #45A29E; /* Teal accent */
+    --accent-secondary: #66FCF1;
+    --text-primary: #ffffff;
+    --text-secondary: #C5C6C7;
+    --border-glass: rgba(255, 255, 255, 0.1);
+    --bg-glass: rgba(31, 40, 51, 0.4);
+    --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    --gradient-brand: linear-gradient(135deg, #45A29E 0%, #66FCF1 100%);
+    --gradient-bg: radial-gradient(circle at top right, rgba(69, 162, 158, 0.1), transparent), radial-gradient(circle at bottom left, rgba(102, 252, 241, 0.05), transparent);
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--bg-main);
+    background-image: var(--gradient-bg);
+    color: var(--text-primary);
+    min-height: 100vh;
+    background-attachment: fixed;
+}
+
+/* Typography Overrides */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+.text-muted {
+    color: var(--text-secondary) !important;
+}
+
+/* Glass Navbar */
+.navbar-glass {
+    background: rgba(11, 12, 16, 0.7) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-glass);
+    padding: 1rem 0;
+}
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: var(--text-primary) !important;
+}
+.navbar-brand span {
+    background: var(--gradient-brand);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.nav-link {
+    font-weight: 500;
+    color: var(--text-secondary) !important;
+    transition: color 0.3s ease;
+}
+.nav-link:hover {
+    color: var(--accent-secondary) !important;
+}
+
+/* Glass Cards */
+.glass-card {
+    background: var(--bg-glass);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--border-glass);
+    border-radius: 16px;
+    box-shadow: var(--shadow-glass);
+    color: var(--text-primary);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.glass-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.5);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+.glass-card .card-header {
+    background: transparent;
+    border-bottom: 1px solid var(--border-glass);
+    padding: 1.5rem;
+}
+.glass-card .card-body {
+    padding: 2rem;
+}
+
+/* Modern Inputs */
+.form-control, .form-select {
+    background-color: rgba(0, 0, 0, 0.2);
+    border: 1px solid var(--border-glass);
+    color: var(--text-primary);
+    border-radius: 12px;
+    padding: 0.75rem 1.25rem;
+}
+.form-control:focus, .form-select:focus {
+    background-color: rgba(0, 0, 0, 0.3);
+    border-color: var(--accent-primary);
+    box-shadow: 0 0 0 0.25rem rgba(69, 162, 158, 0.25);
+    color: var(--text-primary);
+}
+.form-control::placeholder {
+    color: rgba(255,255,255,0.3);
+}
+
+/* Premium Buttons */
+.btn {
+    border-radius: 50px;
+    padding: 0.5rem 1.5rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+.btn-primary {
+    background: var(--gradient-brand);
+    border: none;
+    color: var(--bg-main);
+    font-weight: 600;
+}
+.btn-primary:hover {
+    box-shadow: 0 4px 15px rgba(102, 252, 241, 0.4);
+    transform: translateY(-2px);
+    color: #000;
+}
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--border-glass);
+    color: var(--text-primary);
+}
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    transform: translateY(-2px);
+}
+.btn-outline-primary {
+    border: 1px solid var(--accent-primary);
+    color: var(--accent-secondary);
+}
+.btn-outline-primary:hover {
+    background: var(--accent-primary);
+    color: var(--bg-main);
+}
+.btn-danger {
+    background: rgba(220, 53, 69, 0.2);
+    border: 1px solid rgba(220, 53, 69, 0.5);
+    color: #ff6b6b;
+}
+.btn-danger:hover {
+    background: rgba(220, 53, 69, 0.8);
+    color: #fff;
+}
+.btn-warning {
+    background: rgba(255, 193, 7, 0.2);
+    border: 1px solid rgba(255, 193, 7, 0.5);
+    color: #ffd166;
+}
+.btn-warning:hover {
+    background: rgba(255, 193, 7, 0.8);
+    color: #000;
+}
+.btn-success {
+    background: rgba(25, 135, 84, 0.2);
+    border: 1px solid rgba(25, 135, 84, 0.5);
+    color: #06d6a0;
+}
+.btn-success:hover {
+    background: rgba(25, 135, 84, 0.8);
+    color: #fff;
+}
+
+/* Badges */
+.badge.bg-secondary {
+    background: rgba(255,255,255,0.1) !important;
+    border: 1px solid var(--border-glass);
+    color: var(--accent-secondary);
+    padding: 0.5em 0.8em;
+    font-weight: 500;
+}
+
+/* Tables */
+.table {
+    color: var(--text-primary);
+    background: transparent;
+}
+.table-bordered {
+    border-color: var(--border-glass);
+}
+.table-striped>tbody>tr:nth-of-type(odd)>* {
+    color: var(--text-primary);
+    background-color: rgba(255, 255, 255, 0.02);
+}
+.table>thead {
+    background-color: rgba(0,0,0,0.3) !important;
+}
+.table-dark {
+    background-color: rgba(0,0,0,0.4) !important;
+    color: var(--text-primary);
+}
+.table td, .table th {
+    border-color: var(--border-glass);
+    vertical-align: middle;
+}
+.table-responsive {
+    background: var(--bg-glass);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--border-glass);
+    border-radius: 16px;
+    padding: 1rem;
+}
